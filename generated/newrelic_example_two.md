@@ -1,0 +1,64 @@
+<!--
+Replace this comment with an introduction about the module!
+Text and markdown up here will be preserved over time,
+while the rest of the wiki page is generated from the release process.
+-->
+<!-- WARNING: Sections below this comment will be replaced and/or added to automatically. -->
+
+<!-- BEGIN DOCS -->
+# Module Location
+To use this module in your Terraform, use the below source value.
+```hcl
+module "newrelic_example_two" {
+  source = "git::https://github.com/jsbnr/nr-terraform-modules-test.git?ref=newrelic_example_two/v1.0.0"
+  # also any inputs for the module (see below)
+}
+```
+# Module Attributes
+
+<!-- BEGIN_TF_DOCS -->
+## Requirements
+
+| Name | Version |
+|------|---------|
+| <a name="requirement_terraform"></a> [terraform](#requirement\_terraform) | ~> 1.9.5 |
+| <a name="requirement_newrelic"></a> [newrelic](#requirement\_newrelic) | ~> 3.54.0 |
+
+## Providers
+
+| Name | Version |
+|------|---------|
+| <a name="provider_newrelic"></a> [newrelic](#provider\_newrelic) | ~> 3.54.0 |
+
+## Modules
+
+No modules.
+
+## Resources
+
+| Name | Type |
+|------|------|
+| [newrelic_alert_policy.policy](https://registry.terraform.io/providers/newrelic/newrelic/latest/docs/resources/alert_policy) | resource |
+
+## Inputs
+
+| Name | Description | Type | Default | Required |
+|------|-------------|------|---------|:--------:|
+| <a name="input_environment"></a> [environment](#input\_environment) | The name of environment. | `string` | n/a | yes |
+| <a name="input_name"></a> [name](#input\_name) | A name | `string` | n/a | yes |
+
+## Outputs
+
+No outputs.
+<!-- END_TF_DOCS -->
+<!-- END DOCS -->
+
+
+# Changelog
+<!-- CHANGELOG MARKER -->
+## v1.0.0 (2025-01-10)
+* PR [#3](https://github.com/jsbnr/nr-terraform-modules-test/pull/3) - added noew module
+```
+new module
+```
+
