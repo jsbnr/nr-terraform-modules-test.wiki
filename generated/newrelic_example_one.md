@@ -10,7 +10,7 @@ while the rest of the wiki page is generated from the release process.
 To use this module in your Terraform, use the below source value.
 ```hcl
 module "newrelic_example_one" {
-  source = "git::https://github.com/jsbnr/nr-terraform-modules-test.git?ref=newrelic_example_one/v1.0.1"
+  source = "git::https://github.com/jsbnr/nr-terraform-modules-test.git?ref=newrelic_example_one/v1.0.2"
   # also any inputs for the module (see below)
 }
 ```
@@ -57,6 +57,12 @@ No outputs.
 
 # Changelog
 <!-- CHANGELOG MARKER -->
+## v1.0.2 (2025-01-13)
+* PR [#6](https://github.com/jsbnr/nr-terraform-modules-test/pull/6) - patch2
+```
+Imm ade a change to patch2
+```
+
 ## v1.0.1 (2025-01-13)
 * PR [#5](https://github.com/jsbnr/nr-terraform-modules-test/pull/5) - example patch
 ```
